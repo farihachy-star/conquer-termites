@@ -1,0 +1,42 @@
+########################### services ############################
+services:
+  # service item loop
+  - title : "Termite Treatments"
+    icon : "ti-desktop" # themify icon pack: https://themify.me/themify-icons
+    content : "Industry experts in termite treatments."
+    
+  # service item loop
+  - title : "Termite inspections"
+    icon : "ti-layers" # themify icon pack: https://themify.me/themify-icons
+    content : "Do you think you have termites?"
+    
+  # service item loop
+  - title : "Pest Control"
+    image : "../static/images/pest-control.svg" # themify icon pack: https://themify.me/themify-icons
+    content : "Safe and affective approach to the management of pests."
+    
+  # service item loop
+  - title : "See all of our services"
+    content : "" 
+
+
+######################### pricing #####################################
+pricing:
+  enable : true
+  # pricing item comes from "pricing.yml" file
+
+######################## Service step #################################
+steps:
+  enable : true
+  step:
+    # step loop
+    - title : "Discuss with us"
+      content : "A wonderful serenity has taken possession of my entire soul, like these sweet mornings of spring which I enjoy with my whole heart" 
+
+    # step loop
+    - title : "Choose your perfect plan"
+      content : "A wonderful serenity has taken possession of my entire soul, like these sweet mornings of spring which I enjoy with my whole heart" 
+      
+    # step loop
+    - title : "Start your project"
+      content : "A wonderful serenity has taken possession of my entire soul, like these sweet mornings of spring which I enjoy with my whole heart"

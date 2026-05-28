@@ -1,0 +1,50 @@
+{{ define "main" }}
+
+<section class="section">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6 mt-5">
+        <div class="pl-3 mt-5 mt-lg-0">
+          <h2 class="mb-5 mt-2">Your Conquer Termites Northside Branch is here to help.</h2>
+          <div class="card shadow-sm-2" style="width:400px">
+            
+            <div class="card-body p-4">
+              <h4 class="card-title">Al Ferguson</h4>
+              
+              <a href="tel:07 3356 8801" style="font-size: 24px;"><i class="ti-headphone-alt"></i> 07 3356 8801</a>
+
+              <p class="card-text pt-4">PO Box 3188 Newmarket, Qld, 4051</p>
+
+              <a style="border: none;" href="https://book.servicem8.com/request_booking?uuid=f0e0d96d-23cd-4ab6-9e85-cf991f9aeaab" target="_blank"><img loading="lazy" src="https://www.servicem8.com/images/plugin_online_booking/Booking-Request-Button.png" alt="Online Enquiry powered by ServiceM8" width="250" height="69"></a>
+            </div>
+            <img class="card-img-bottom" src="/images/contact/conquer-north-team-website.jpeg" alt="Card image">
+          </div>
+            <p class="small pt-5">Conquer Termites North-side office is based in Newmarket. In our drive to deliver excellent and prompt service, this location allows us to reach any North-side suburb in less than 30 minutes.
+            </p>
+
+          <p class="mt-5">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path fill-rule="evenodd" d="M13.22 19.03a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06l-6.25-6.25a.75.75 0 10-1.06 1.06l4.97 4.97H3.75a.75.75 0 000 1.5h14.44l-4.97 4.97a.75.75 0 000 1.06z"></path></svg>
+            <a class="btn-main" href="/about">
+              Check us out.
+            </a>
+          </p>
+        
+        </div>
+      </div>
+      <div id="map" class="col-lg-6">
+    Map Holder
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section intro">
+<!-- Map -->
+{{ partial "map.html" . }}
+</section>
+
+<!-- Section Expertise Start -->
+{{ partial "our-clients.html" . }}
+<!-- Section Expertise End -->
+
+{{ end }}

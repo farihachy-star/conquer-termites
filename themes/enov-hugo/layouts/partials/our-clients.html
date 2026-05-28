@@ -1,0 +1,40 @@
+{{ $data := index .Site.Data .Site.Language.Lang }}
+
+{{ with $data.homepage.feature }}
+<section class="section intro bg-primary mb-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-4">
+        <div class="pt-2 mb-4 mb-lg-0">
+          <h2 class="mt-3 text-light text-left">See what our clients are saying</h2>
+          <p class="text-white-50">Customer satisfaction is one of our highest priorities.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-8 ml-auto">
+        <div class="row justify-content-center">
+          <div class="col-lg-4 col-md-4 col-sm-4">
+            <div class="card mb-4 p-4 text-center shadow-sm-2" data-aos="fade-up">
+              <h4 class="mb-3 mt-2">Conquer Termites Northside</h4>
+              <g:ratingbadge merchant_id=MERCHANT_ID></g:ratingbadge>
+              <img src="../images/home/google-review.png" style="width:160px;" class="mx-auto d-block mb-3"></img>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-4">
+            <div class="card mb-4 p-4 text-center shadow-sm-2" data-aos="fade-up">
+              <h4 class="mb-3 mt-2">Conquer Termites South Central</h4>
+              <img src="../images/home/google-review.png" style="width:160px;" class="mx-auto d-block mb-3"></img>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-4">
+            <div class="card mb-4 p-4 text-center shadow-sm-2" data-aos="fade-up">
+              <h4 class="mb-3 mt-2">Conquer Termites Brisbane</h4>
+              <img src="../images/home/google-review.png" style="width:160px;" class="mx-auto d-block mb-3"></img>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

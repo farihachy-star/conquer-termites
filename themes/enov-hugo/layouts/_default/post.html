@@ -1,0 +1,6 @@
+<div class="blog-item text-left ">
+  <img src="{{ .Params.Image | absURL }}" alt="{{ .Title | markdownify }}" class="img-fluid mb-4 rounded">
+      <span class="text-sm pl-4 pr-4 pb-4 letter-spacing"><i class="ti-time mr-1"></i>
+      {{ .PublishDate.Format "January 02, 2006" }}</span>
+  <h3 class="mb-1 text-left pl-4 pr-4 pt-2 pb-4"><a href="{{ .Permalink }}">{{ .Title | markdownify }}</a></h3>
+</div>

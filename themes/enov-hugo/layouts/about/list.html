@@ -1,0 +1,135 @@
+{{ define "main" }}
+
+{{ $data := index .Site.Data .Site.Language.Lang }}
+
+<!-- about -->
+{{ if $data.about.about.enable }}
+{{ with $data.about.about }}
+<section class="slider-about">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6">
+        <div class="hero-block text-left">
+          <h1 class="animated fadeInUp mb-3 pb-3 text-white">{{ .title | markdownify }}</h1>
+          <p class="text-sm pb-4 text-white align-items-left text-left">There is no such thing as a silly question - <em>We strive to help.</em></p>
+          <a class="pr-4" href="tel:1300417007"><img src="/images/button-cta-call.svg" alt="Contact Conquer Termites" style="width:270px;height:57px;"></a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="p-5 d-flex align-items-center h-100 ml-4">
+          <a  href="https://player.vimeo.com/video/653891007" class="videoplay mr-3 text-white popup-youtube"><i class="bi bi-play-fill"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+{{ end }}
+<!-- /about -->
+
+<!-- Quote Block -->
+<section class="section">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12 text-center">
+        <h3 class="pb-4" style="color:#A6CE39;">Our philosophy</h3>
+        <h2>“Providing the right advice and excellent service<br> to you is our driving force”</h2>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Quote Block -->
+
+<!-- About Great Block -->
+<section class="mt-0 bg-grey pb-5">
+        <div class="row g-0">
+          <div class="col-lg-6 ">
+            <div class="d-flex align-items-center h-100 justify-content-center">
+              <div class="col-xl-8 col-lg-6">
+              <div class="pe-lg-5 pt-5 pb-5">
+                  <h2 class="mb-5 mt-2 pb-0">What makes <br>Conquer Termites great?</h2>
+                    <ul>
+                        <li >Great <a href="https://conquertermites.com.au/contact-us/feedback/">Google Reviews</a> and testimonials – customers like us!</li>
+                        <li>Insured to the maximum amount – $10,000,000, for Public Liability</li>
+                        <li>Commitment to excellence – always strive to deliver “best practice”</li>
+                        <li style="text-align: left;">Strong emphasis on in-house training to ensure all technicians have the practical knowledge to problem solve all situations</li>
+                        <li>All our technicians are equipped with the full array of detection devices such as thermal imaging cameras, moisture meters and termitrac detection devices. <a href="https://conquertermites.com.au/services/termite-detection/">detection devices we use info</a></li>
+                        <li>We have developed our own digital reporting system that goes beyond industry standards to deliver you understandable outcomes.</li><br>
+                    </ul>
+
+                    <p class="mt-0">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path fill-rule="evenodd" d="M13.22 19.03a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06l-6.25-6.25a.75.75 0 10-1.06 1.06l4.97 4.97H3.75a.75.75 0 000 1.5h14.44l-4.97 4.97a.75.75 0 000 1.06z"></path></svg>
+                      <a class="btn-main" href="/about">
+                        The Conquer Story
+                      </a>
+                    </p>
+                    <p class="mt-4 pb-2">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path fill-rule="evenodd" d="M13.22 19.03a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06l-6.25-6.25a.75.75 0 10-1.06 1.06l4.97 4.97H3.75a.75.75 0 000 1.5h14.44l-4.97 4.97a.75.75 0 000 1.06z"></path></svg>
+                      <a class="btn-main" href="/about">
+                        Our values and mission statement
+                      </a>
+                    </p>
+                  <a class="pr-4 pt-3 mt-3 mb-5" href="tel:1300417007">
+                      <p class="text-sm pt-2">There is no such thing as a silly question - <em>We strive to help.</em></p>
+                      <img src="/images/button-cta-call.svg" alt="Contact Conquer Termites" style="width:270px;height:57px;">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="object-fit: contain;" class="col-lg-6">
+            <div class="pt-5 pt-md-5 text-center text-xl-end">
+              <div class="mt-auto pt-5">
+                <img src="/images/about/about-us-great-conquer-termites.jpg" class="img-fluid" data-src="/images/about/about-us-great-conquer-termites.jpg" alt="Conquer Termites - Trust is Important">
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+</section>
+<!-- About Great Block -->
+
+{{ partial "about-trust.html" . }}
+
+
+{{ partial "about-tabs.html" . }}
+
+<!-- clients -->
+{{ if $data.about.clients_logo.enable }}
+<section class="section bg-grey">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12 text-center">
+        <h2 class="pb-4">Media exposure</h2>
+        <p class="pb-5">As a leader in our industry we were proud to be asked by Channel Nine &amp; Seven to comment on termite issues – <a href="https://conquertermites.com.au/about/termite-videos/"><b><u>Channel Nine Video</b></u></a>– <a href="http://youtu.be/wBYIUXaL_NA" target="_blank"><b><u>Channel 7 Brisbane</u></b></a>. More recently, the <a href="https://conquertermites.com.au/index.php/blog/"><b><u>Sunday Mail</b></u></a> interviewed Rowan about pest control matters.<br><br>Conquer Termites was asked by the Queensland Institute of Architects to conduct a seminar about termite proofing options and the building code requirements. Conquer Termites are regular guests on ABC 612&nbsp; to discuss all things pest and to take listeners calls.<br><br> <b>We love talking termites!</b></p>
+      </div>
+      {{ range .Site.Params.clients_logo }}
+      <div class="col-lg-3 col-md-4 col-sm-4">
+        <img src="{{ .logo | absURL }}" alt="logo" class="img-fluid w-100">
+      </div>
+      {{ end }}
+            <p class="col-lg-12 col-md-12 col-sm-12 pt-5 text-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path fill-rule="evenodd" d="M13.22 19.03a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06l-6.25-6.25a.75.75 0 10-1.06 1.06l4.97 4.97H3.75a.75.75 0 000 1.5h14.44l-4.97 4.97a.75.75 0 000 1.06z"></path></svg>
+              <a class="btn-main" href="#">
+                            View more of our Videos
+              </a>
+            </p>
+    </div>
+  </div>
+</section>
+{{ end }}
+<!-- /clients -->
+
+    <a href="#" class="float-phone">
+      <i class="bi bi-telephone-fill my-float"></i>
+    </a>
+    <a href="/contact/" class="float-email">
+      <i class="bi bi-envelope-fill my-float"></i>
+    </a>
+
+{{ partial "five-star.html" . }}
+
+
+{{ partial "our-clients.html" . }}
+
+{{ end }}

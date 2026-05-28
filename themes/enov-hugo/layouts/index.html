@@ -1,0 +1,128 @@
+{{ define "main" }}
+
+{{ $data := index .Site.Data .Site.Language.Lang }}
+
+<!-- Slider Start -->
+{{ if $data.homepage.banner.enable }}
+{{ with $data.homepage.banner }}
+
+<section class="slider">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6">
+        <div class="hero-block text-left">
+          <h1 class="animated fadeInUp mb-3 text-white">{{ .title | markdownify }}</h1>
+          <span class="d-block mb-3">{{ .subtitle | markdownify }}</span>
+        </div>
+      </div>
+      <div class="col-lg-6 pl-5">
+        <div class="p-5 d-flex align-items-center h-100 ml-4">
+          <a href="https://player.vimeo.com/video/653891007?h=926c14f772" class="videoplay mr-3 text-white popup-youtube"><i class="bi bi-play-fill"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+{{ end }}
+
+{{ partial "service-page-feature.html" . }}
+
+<!-- Section About Start -->
+{{ if $data.homepage.about.enable }}
+{{ with $data.homepage.about }}
+<section class="about p-5 p-lg-5 p-md-5 mb-4">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6">
+        <div class="mb-5 mt-5 mb-lg-0" data-aos="fade-right" data-aos-delay="200">
+          <img src="{{ .image | absURL }}" alt="" class="img-fluid">
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="about-item pl-2 mt-5 mt-lg-0 mb-5">
+          <h2 class="mb-4 mt-5 font-secondary">{{ .title | markdownify }}</h2>
+          <p class="mb-2">{{ .content | markdownify }}</p>
+          <p class="mt-5">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path fill-rule="evenodd" d="M13.22 19.03a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06l-6.25-6.25a.75.75 0 10-1.06 1.06l4.97 4.97H3.75a.75.75 0 000 1.5h14.44l-4.97 4.97a.75.75 0 000 1.06z"></path></svg>
+            <a class="btn-main" href="/about">
+              What makes us tick
+            </a>
+          </p>
+          <p class="small pl-5 pt-0">Learn more about us.</p>
+
+          <p class="mt-5">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path fill-rule="evenodd" d="M13.22 19.03a.75.75 0 001.06 0l6.25-6.25a.75.75 0 000-1.06l-6.25-6.25a.75.75 0 10-1.06 1.06l4.97 4.97H3.75a.75.75 0 000 1.5h14.44l-4.97 4.97a.75.75 0 000 1.06z"></path></svg>
+            <a class="btn-main" href="/about">
+              Our accreditations, licenses & insurances
+            </a>
+          </p>
+          <p class="small pl-5 pt-0">Learn more about us.</p>
+         <br>
+          <a class="pr-4 cta-button" href="tel:1300417007"><img src="/images/button-cta-call-2.svg" alt="Contact Conquer Termites" style="width:250px;height:57px;">
+          <a class="pb-5 cta-button" href="contact"><img src="/images/button-cta.svg" alt="Contact Conquer Termites" style="width:250px;height:57px;"></a>
+          <p class="text-sm text-center pt-4">There is no such thing as a silly question - <em>We strive to help</em></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+{{ end }}
+<!-- Section About End -->
+
+
+{{ partial "feature.html" . }}
+
+{{ partial "about-block.html" . }}
+
+{{ partial "expertise.html" . }}
+
+{{ partial "five-star.html" . }}
+
+{{ partial "our-clients.html" . }}
+
+
+<!-- Section Blog Start -->
+{{ if $data.homepage.blog.enable }}
+<section class="section blog-latest mb-5">
+  <div class="container">
+    {{ with $data.homepage.blog }}
+    <div class="row justify-content-left">
+      <div class="col-lg-6 text-left">
+          <h2 class="mb-5">{{ .title | markdownify }}</h2>
+      </div>
+    </div>
+    {{ end }}
+
+    <div class="row">
+      {{ range $index, $element:= first 3 ( where .Site.RegularPages "Type" "post" )}}
+      {{ $delay:= mul $index 100 }}
+      <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+        <div class="shadow blog-item bg-white rounded" data-aos="fade-up" data-aos-delay="{{ $delay }}"
+          data-aos-duration="500">
+          <img src="{{ .Params.Image | absURL }}" class="img-fluid rounded-top" alt="{{ .Title | markdownify }}">
+          <div class="p-4">
+            <div class="d-flex w-100 justify-content-between">
+              <span class="text-sm letter-spacing secondary-color"><i class="ti-time mr-1"></i>
+                {{ .PublishDate.Format "January 02, 2006" }}</span>
+            </div>
+            <h3 class="mb-2 mt-2"><a href="#">{{ .Title | markdownify }}</a></h3>
+          </div>
+        </div>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+<!-- Section Blog End -->
+
+    <a href="#" class="float-phone">
+      <i class="bi bi-telephone-fill my-float"></i>
+    </a>
+    <a href="/contact/" class="float-email">
+      <i class="bi bi-envelope-fill my-float"></i>
+    </a>
+
+{{ end }}

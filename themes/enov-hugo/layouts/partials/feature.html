@@ -1,0 +1,56 @@
+{{ $data := index .Site.Data .Site.Language.Lang }}
+
+{{ with $data.homepage.feature }}
+<section class="section intro bg-green">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-6">
+        <div class="pt-2 mb-4 mb-lg-0">
+          <h2 class="mt-3 text-md text-light text-center">Get expert advice & service</h2>
+              <div class="mt-auto pt-0">
+                  <img src="/images/home/mites.jpg" href="https://player.vimeo.com/video/653891007" class="img-fluid" data-src="../static/images/mites.jpg" alt="Conquer Termites Termites"></a>
+              </div>
+              <div class="align-items-center text-center">
+                <a href="https://player.vimeo.com/video/698881058?h=aedf5637ac" class="videoplay-termites text-white popup-youtube"><i class="bi bi-play-fill"></i></a>
+              </div>
+              <a href="https://player.vimeo.com/video/698881058?h=aedf5637ac"><p class="text-center pt-4" style="color:#fff;">"See these termites dance."</p></a>
+        </div>
+      
+      </div>
+
+      <div class="col-lg-6 ml-auto pl-4 mt-4">
+        <div class="row justify-content-center">
+          <div class="col-lg-6 col-md-6 col-sm-6">
+            <div class="card mb-4 p-4 text-center shadow-sm-2" data-aos="fade-up">
+              <img src="../images/home/termite-treatments.svg" style="width:75px;" class="mx-auto d-block"></img>
+              <h3 class="mb-1 mt-2">Termite Treatments</h3>
+              <p style="font-size: small; line-height: 22px;">Industry experts in termite treatments.</p>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-6">
+            <a href="/service"><div class="card mb-4 p-4 text-center shadow-sm-2" data-aos="fade-up">
+              <img src="../images/home/termite-inspections.svg" style="width:75px;" class="mx-auto d-block"></img>
+              <h3 class="mb-1 mt-2">Termite Inspections</h3>
+              <p style="font-size: small; line-height: 22px;">Do you think you <br>have termites?</p>
+            </div></a>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-6">
+            <div class="card mb-4 p-4 text-center shadow-sm-2" data-aos="fade-up">
+              <img src="../images/home/pest-control.svg" style="width:75px;" class="mx-auto d-block"></img>
+              <h3 class="mb-1 mt-2">Pest Control</h3>
+              <p style="font-size: small; line-height: 22px;">Proactivity is key to the management of pests.</p>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-6">
+            <div class="card-service mb-4 p-4 text-center shadow-sm-2" data-aos="fade-up">
+              <img src="../images/home/services.svg" style="width:75px;" class="mx-auto d-block"></img>
+              <h3 class="mb-1 mt-2 text-light">All Services</h3>
+              <p class="text-light"style="font-size: small; line-height: 22px;">View all of the services we provide.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

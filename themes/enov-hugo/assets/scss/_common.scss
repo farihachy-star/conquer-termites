@@ -1,0 +1,758 @@
+/* preloader */
+.preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #fff;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-toggle .icon-bar {
+  background: $primary-color;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"],
+input[type="tel"] {
+  box-shadow: none;
+  height: 45px;
+  outline: none;
+  font-size: 14px;
+
+  &:focus {
+    box-shadow: none;
+    border: 1px solid $primary-color;
+  }
+}
+
+
+.form-control {
+  box-shadow: none;
+  border-radius: 0;
+
+  &:focus {
+    box-shadow: none;
+    border: 1px solid $primary-color;
+  }
+}
+
+//
+
+.py-7 {
+  padding: 7rem 0px;
+}
+
+// Hero Block
+
+.hero-block {
+  max-width: 57.5rem;
+  margin: 0 auto;
+  background-color: $primary-header-overlay;
+  padding: 35px;
+  border-radius: 5px;
+}
+
+// Hero Block
+
+.py-7 {
+  padding: 7rem 0px;
+}
+
+
+// Expertise Buttons
+
+.x-nav-tabs {
+    color: #684287;
+}
+
+.x-nav-item.show {
+  padding: 25px;
+  background-color: #444;
+}
+
+.x-nav-item {
+  padding-top:25px;
+}
+
+.x-nav-link.active {
+  background-color: $primary-color;
+  color: $light!important;
+  padding: 40px;
+}
+
+.x-nav-link {
+    font-size: 22px;
+    border: 1px solid $border-color;
+    border-radius: 0.3rem;
+    display: block;
+    padding: 40px;
+    color: $primary-color;
+    background-color: #fff;
+}
+
+.x-nav-link.hover {
+  background-color: $secondary-color!important;
+  color: $light!important;
+  padding: 40px;
+}
+
+// Reccommended
+
+.r-nav-tabs {
+    color: #684287;
+}
+
+.r-nav-item.show {
+  padding: 25px;
+  background-color: #444;
+}
+
+.r-nav-item {
+  padding-top:25px;
+}
+
+.r-nav-link.active {
+  background-color: $primary-color;
+  color: $light!important;
+  padding: 35px;
+}
+
+.r-nav-link {
+    border: 1px solid $border-color;
+    border-radius: 0.3rem;
+    display: block;
+    padding: 35px;
+    color: $primary-color;
+    background-color: #fff;
+}
+
+.r-nav-link.hover {
+  background-color: $secondary-color!important;
+  color: $light!important;
+  padding: 35px;
+}
+
+
+// About Tabs
+
+.nav-tabs {
+    border-bottom: 1px solid #dee2e6;
+}
+
+.nav {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    padding-left: 0;
+    margin-bottom: 0;
+    list-style: none;
+}
+
+.nav-justified .nav-item {
+    -ms-flex-preferred-size: 0;
+    flex-basis: 0;
+    -ms-flex-positive: 1;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.nav-tabs .nav-item {
+    margin-bottom: -1px;
+}
+
+.nav-tabs .nav-item {
+    margin-bottom: -1px;
+}
+
+.nav-tabs .nav-item.show .nav-link, .nav-tabs .nav-link.active {
+    color: #fff;
+    background-color: #684287;
+    border-color: #dee2e6 #dee2e6 #fff;
+}
+
+.nav-tabs .nav-link:focus, .nav-tabs .nav-link:hover {
+    border-color: #e9ecef #e9ecef #dee2e6;
+}
+
+.nav-tabs .nav-link {
+    border: 2px solid transparent;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.nav-link:focus, .nav-link:hover {
+    text-decoration: none;
+}
+
+
+// About Bottom Tabs
+
+.nav-link.active {
+  background-color: $primary-color;
+  color: #fff!important;
+}
+
+.nav-tags-stack {
+    text-align: left;
+
+}
+
+
+
+.btn {
+  display: inline-block;
+  padding: 1rem 2rem;
+  text-transform: uppercase;
+  border-radius: 4px;
+  color: $primary-color;
+  font-size: 14px;
+  line-height: 14px;
+  font-weight: 600;
+  box-shadow: rgb(153, 153, 153) 0px 0px 0px 0px;
+  border: 1px solid transparent;
+
+  @include transition (all, 0.2s, ease);
+
+  &.btn-icon {
+    i {
+      font-size: 16px;
+      vertical-align: middle;
+      margin-right: 5px;
+      font-color: $secondary-color;
+    }
+  }
+
+
+  &:focus {
+    outline: 0px;
+    color: $secondary-color;
+    border: 0px;
+    box-shadow: none;
+  }
+}
+
+.btn-main {
+  color: $primary-color;
+  font-size: 18px;
+  text-transform: uppercase;
+  @include transition (all, 0.2s, ease);
+  padding-left: 15px;
+
+  &:hover {
+    color: #a6ce39;
+  }
+}
+
+.btn-srvice {
+  color: $primary-color;
+  font-size: 18px;
+  text-transform: uppercase;
+  @include transition (all, 0.2s, ease);
+
+  &:hover {
+    color: #a6ce39;
+  }
+}
+
+
+.btn-white {
+  background: $light;
+  color: $black;
+  @include transition (all, 0.2s, ease);
+
+  &:hover {
+    border-color: $primary-color;
+    background: $primary-color;
+    color: $light;
+  }
+}
+
+
+.btn-solid-border {
+  border-color: $border-color;
+  background: transparent;
+  color: $primary-color;
+
+  &:hover {
+    border-color: $primary-color;
+    background: $primary-color;
+    color: $light;
+  }
+}
+
+.btn-main-border {
+  border-color: $primary-color;
+  background: transparent;
+  color: $light;
+
+  &:hover {
+    border-color: $primary-color;
+    background: $primary-color;
+    color: $light;
+  }
+}
+
+.btn-transparent {
+  @extend .btn-main;
+  background: transparent;
+  padding: 0;
+  color: $primary-color;
+
+  &:hover {
+    background: transparent;
+    color: $primary-color;
+  }
+}
+
+
+.btn-round {
+  border-radius: 4px;
+}
+
+.btn-round-full {
+  border-radius: 50px;
+}
+
+
+.btn.active:focus,
+.btn:active:focus,
+.btn:focus {
+  outline: 0;
+}
+
+
+img.youtube-thumb {
+    bottom: 0;
+    display: block;
+    left: 0;
+    margin: auto;
+    max-width: 100%;
+    width: 100%;
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: auto;
+}
+
+.youtube-player {
+    display: block;
+    width: 100%;
+    padding-bottom: 63%;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    cursor: hand;
+    cursor: pointer;
+    display: block;
+}
+
+div.play-button {
+    height: 72px;
+    width: 72px;
+    left: 50%;
+    top: 50%;
+    margin-left: -36px;
+    margin-top: -36px;
+    position: absolute;
+    background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAA8FBMVEUAAAAAAADq6ur6+voAAAAuLi4GBgYAAABfX18AAAD19fUAAACenp7z8/Pw8PBOTk4REREAAAAAAAAAAADc3Nyvr69mZmZHR0cAAAAAAAAAAAAWFhYMDAwAAACjo6Nvb29sbGz8/Pzs7Ozp6emxsbFAQEAmJibQ0NDNzc3CwsK8vLyZmZkpKSkAAAAAAAAAAAAAAAAAAAAAAAAAAACgoKA7OzvHx8fFxcWAgIDm5uZYWFhUVFRLS0snJycODg4AAAAAAADl5eXY2NjExMSWlpaVlZUAAAAAAAAAAAAAAACoqKgAAACDg4MyMjIAAAD///9SmF7MAAAAT3RSTlOzAPf9Br20lMqn+7Dc+vnFt6yjgfHhy8NoR0G4tizezs3++Pbiwrvt7Ofm2rxYUU4lGxML3MDq6dP1x8fEvLZ8MfXw6NnZmolgPN+g0757xSwr/gAAA9lJREFUWMOclelSIjEUhc9AL0iD7PsuQ8siO1IWqDhOjeNW5v3fZk6HsZQlhOb7B5V8ybk3SePHAUaF5w/7LQEk3uyP58Lo0FilaDJcnWGLs9Vw4k9kFP9iP06qaBwtmvaTkJi1SCcdCAsRDqQ7kZoJSbI/PUpkDNaRFpmA2CKQWawjDgy9qPIE4kaaYi/NiAvyVNGIjLyMlAkKj/C8V8+5cSDu5uq9OTOSYEZGzBuHRGMbnDVryBzVWwsbWLdVuc/GjG7YY7XowatOVpbmMmRhD1boUi6S9Sr1oBIVHaD8Kkg7BiWxtiCvZcAp7hcVAFw9ctBFDQepXXDQ4xWAwj7RiwO0vCHdEjSUut5yLcB52RVV6MlF2ZR3HME72xrN0VTZFo1Z52vvDC9xFLEox16z4uNNkWEDLtt13sKRtM7ZPBewjQ1RHrhPcw16jjZx/+l7IP9dVAGQYX2W8MGSdfoJoPJNxGBZNuIGvrjhlCzDfYkGQDzAvsMnXZYpDgw+RVN2bMb/SvBJiavP2Lnpf1EfMBtyl35hPRom0F+LjKSsdBsn0Jb1ThpSVATu2IAYTiDGVt8BRSlKARG+GzgJvioRIOWJJg4sntIQdvltQkeIt8GCM6Fo+PlrFxH8U8ZB5B4WwJCilCx1FftEQvwKaUxVITLMRlECaCpKLTyYT1PuJpAwMAJM3lZLKdLks3h3TVBTAGpCzKEU6fLNhaiBmrxsfk8t0uXryQOQRwroCFFXi3T56kJ0gBVsgF+OnFqky5fj+wZqkrJprlqky+fygwJqEgDf8bhapMsXZ89BDeGNhVqkzSfW0x1fon+9mM1qwzAQhIVwnLZYLY5zM5ikKDefgoUqaJoeDDmUkPd/m3q91iWSpXVVsjeDEehnZ2c+4y6UTws9L9la79laPW3th37Y2nvYLR42/fpN+PrJD7IPP8gKWqSLt4iOtgipaQ2haSky0gdlREwykpWM8ZCw6aiwcRC2mNQaotTGxL+niP8Tiv/RfrmlqeOIHWFAXhjrEgfkxY7sNnlkWxMhk01Euq25oq2xRqv5q9FqwGj9r/VLN6N39lgutcdv1h57DLtQjFxKuIYdI0T7uiRCKPi7hQjhhprD0lBzgFAzG7M+SOc8G7Mw+ClOD35cQfCbjaJbyIY7Fqwd5MwtRtGEcPw5hmP5BeGYFNeZt5y4HgIIzX6EF50LEAoECA0CBALSkIg0hB6QxqrO83o1IA0tcKjIKyINEmQ5FfzmLV6cRsjy/TDs44Ko95fbXphZEJWOxuiwrirZXZUVBda5lQ348LzeAD7crM8DPswCP/8CIjMI7dToeGUAAAAASUVORK5CYII=) no-repeat;
+}
+
+
+//  Section Title
+.section {
+  padding: 100px 0;
+}
+
+
+.section-title {
+  margin-bottom: 70px;
+
+  h2 {
+    font-family: $secondary-font;
+    font-size: 53px;
+    line-height: 63px;
+  }
+}
+
+
+
+
+.overly {
+  position: relative;
+
+  &:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    background: #000;
+  }
+}
+
+
+.overly-2 {
+  position: relative;
+
+  &:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(23, 24, 33, 0.4);
+  }
+}
+
+.overly-3 {
+  position: relative;
+
+  &:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: $primary-color;
+    opacity: .95;
+  }
+}
+
+
+.text-color {
+  color: $primary-color;
+}
+
+.text-black {
+  color: $black;
+}
+
+
+
+.text-sm {
+  font-size: 14px;
+}
+
+.text-md {
+  font-size: 32px;
+  line-height: 42px;
+}
+
+.text-lg {
+  font-size: 80px;
+}
+
+.no-spacing {
+  letter-spacing: 0px
+}
+
+
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus,
+a:hover {
+  color: $secondary-color;
+  text-decoration: none;
+}
+
+a:focus {
+  outline: none;
+}
+
+
+.content-title {
+  font-size: 40px;
+  line-height: 50px;
+}
+
+
+
+.page-title {
+  padding-top: 220px;
+  padding-bottom: 120px;
+  @extend .overly-2;
+
+  h1 {
+    color: $light;
+  }
+
+  p {
+    color: $light;
+  }
+}
+
+// Background
+
+.bg-green {
+  background: $secondary-color;
+}
+
+.bg-grey {
+  background: $background-grey;
+}
+
+.bg-black {
+  background: $black;
+}
+
+
+.bg-gradient {
+  background-image: linear-gradient(145deg, rgba(19, 177, 205, 0.95) 0%, rgba(152, 119, 234, 0.95) 100%);
+  background-repeat: repeat-x;
+}
+
+.bg-primary {
+  background: $primary-color !important;
+}
+
+
+
+@include mobile-xs {
+
+  .content-title {
+    font-size: 28px;
+    line-height: 46px;
+  }
+
+  .p-5 {
+    padding: 2rem !important;
+  }
+
+
+  .text-lg {
+    font-size: 3rem;
+  }
+
+  h2,
+  .h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    line-height: 36px;
+  }
+
+
+}
+
+@include mobile {
+
+  .content-title {
+    font-size: 28px;
+    line-height: 46px;
+  }
+
+  h2,
+  .h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    line-height: 36px;
+  }
+
+  .p-5 {
+    padding: 2rem !important;
+  }
+
+
+
+}
+
+/* The Overlay (background) */
+.overlay {
+  /* Height & width depends on how you want to reveal the overlay (see JS below) */   
+  height: 100%;
+  width: 0;
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  left: 0;
+  top: 0;
+  background-color: rgba(255,255,255, 0.9);
+  overflow-x: hidden; /* Disable horizontal scroll */
+  transition: 0.5s; /* 0.5 second transition effect to slide in or slide down the overlay (height or width, depending on reveal) */
+}
+
+/* Position the content inside the overlay */
+.overlay-content {
+  position: relative;
+  top: 25%; /* 25% from the top */
+  width: 100%; /* 100% width */
+  text-align: center; /* Centered text/links */
+  margin-top: 30px; /* 30px top margin to avoid conflict with the close button on smaller screens */
+}
+
+/* The navigation links inside the overlay */
+.overlay a {
+  padding: 8px;
+  text-decoration: none;
+  font-size: 22px;
+  color: $primary-color;
+  display: block; /* Display block instead of inline */
+  transition: 0.3s; /* Transition effects on hover (color) */
+}
+
+/* When you mouse over the navigation links, change their color */
+.overlay a:hover, .overlay a:focus {
+  color: $secondary-color;
+}
+
+/* Position the close button (top right corner) */
+.overlay .closebtn {
+  position: absolute;
+  top: 20px;
+  right: 45px;
+  font-size: 60px;
+}
+
+/* When the height of the screen is less than 450 pixels, change the font-size of the links and position the close button again, so they don't overlap */
+@media screen and (max-height: 450px) {
+  .overlay a {font-size: 20px}
+  .overlay .closebtn {
+    font-size: 40px;
+    top: 15px;
+    right: 35px;
+  }
+}
+
+
+/* Icon > */
+[class^="ti-"], [class*=" ti-"] {
+    font-family: 'themify';
+    speak: none;
+    font-style: normal;
+    color: #a6ce39;
+    font-weight: 500;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+.card-service {
+    position: relative;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: #81A817;
+    background-clip: border-box;
+    border: 0px solid rgba(255,255,255,1)!important;
+    border-radius: 5px!important;
+}
+
+.card {
+    border: 0px solid rgba(255,255,255,1)!important;
+    border-radius: 5px!important;
+}
+
+.card:hover{
+  transform: scale(1.05)!important;
+  box-shadow: 0 10px 20px rgba(0,0,0,.12), 0 4px 8px rgba(0,0,0,.06);
+}
+
+.cta-button:hover{
+  transform: scale(1.05)!important;
+}
+
+.videoplay {
+    background: #6842878f!important;
+    color: #a6ce39!important;
+    display: inline-block;
+    text-align: center;
+    width: 90px;
+    height: 90px;
+    font-size: 42px;
+    padding-top: 25px;
+    border-radius: 100%;
+    position: inherit;
+    margin-left: 0px!important;
+}
+
+.videoplay-termites {
+    background: #6842878f!important;
+    color: #ffffff!important;
+    display: inline-block;
+    text-align: center;
+    width: 55px;
+    height: 55px;
+    font-size: 24px;
+    padding-top: 16px;
+    border-radius: 100%;
+    position: inherit;
+    margin-left: 0px!important;
+}
+
+/* Makes cards overlay on the background image for sexy time. */
+
+.stack-box {
+    position: relative;
+    top: -3rem;
+}
+
+
+.shadow {
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.05)!important;
+}
+
+
+/* Floating Button */
+
+.float-phone{
+  position:fixed;
+  width:44px;
+  height:44px;
+  top:50%;
+  left:0px;
+  padding-top:8px;
+  background-color:#a6ce39;
+  color:#FFF;
+  border-radius:0px;
+  text-align:center;
+  box-shadow: 2px 2px 5px #0003;
+}
+
+.float-phone:hover{
+  color:#684287!important;
+}
+
+.float-email{
+  position:fixed;
+  width:44px;
+  height:44px;
+  bottom:50%;
+  left:0px;
+  padding-top:8px;
+  background-color:#684287;
+  color:#FFF;
+  border-radius:0px;
+  text-align:center;
+  box-shadow: 2px 2px 5px #0003;
+}
+
+
+.my-float{
+  margin-top:22px;
+}

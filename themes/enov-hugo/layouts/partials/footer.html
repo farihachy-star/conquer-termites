@@ -1,0 +1,158 @@
+<!-- footer Start -->
+
+      <div class="container pb-5">
+        <div class="row">
+          <div class="col-2 pt-5">
+            <div class="col">Services
+              <p class="text-primary-color pt-4 small">
+                Customer Reviews<br>
+                Service Areas<br>
+                Customer Care<br>
+                Reviews & Testimonials
+              </p>
+            </div>
+          </div>
+          <div class="col-2 pt-5">
+            <div class="col">Inspections
+              <p class="text-primary-color pt-4 small">
+                Found Termites<br>
+                Termite Inspection<br>
+                Pre Purchase Inspection<br>
+                Initial Inspection
+              </p>
+            </div>
+          </div>
+          <div class="col-2 pt-5">
+            <div class="col">Pest Control
+              <p class="text-primary-color pt-4 small">
+                General Pest Control<br>
+                Specialised Pest Control<br>
+              </p>
+            </div>
+          </div>
+          <div class="col-2 pt-5">
+            <div class="col">About
+              <p class="text-primary-color pt-4 small">
+                The Leadership Team<br>
+                Customer Care<br>
+                Service Areas<br>
+                Reviews
+              </p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="mt-auto pt-0">
+                <img src="/images/termites-footer.jpg" class="img-fluid" data-src="/images/termites-footer.jpg" alt="Conquer Termites Termites">
+              </div>
+            </div>
+          </div>
+      </div>
+    </div>
+
+<footer class="footer section">
+
+  <div class="container pb-5">
+    <div class="row">
+      <div class="col text-green">Conquer Termites Brisbane
+        <p class="text-white pt-4 small">
+          <a href="tel:0733991226" class="text-white">P: 07 3399 1226<br>
+          <a href="mailto:sales@conquertermites.com.au" class="text-white">E: sales@conquertermites.com.au</a><br>
+          PO Box 347<br>
+          Cannon Hill, Brisbane, Qld, 4170<br></p>
+      </div>
+      <div class="col text-green">Conquer Termites South Central Brisbane
+        <p class="text-white pt-4 small">
+          <a href="tel:0432721715" class="text-white">P: 0432 721 715<br>
+          <a href="mailto:nick@conquertermites.com.au" class="text-white">E: nick@conquertermites.com.au</a><br>
+          PO Box 6230<br>
+          Mt Gravatt, Qld, 4122<br></p>
+      </div>
+      <div class="col text-green">Conquer Termites Northside
+        <p class="text-white pt-4 small">
+          <a href="tel:0733568801" class="text-white">P: 07 3356 8801<br>
+          <a href="mailto:bris.north@conquertermites.com.au" class="text-white">E: bris.north@conquertermites.com.au</a><br>
+          PO Box 3188<br>
+          Newmarket, Brisbane, Qld, 4051<br></p>
+      </div>
+      <div class="col text-green">Conquer Termites Gold Coast & Hinterland
+        <p class="text-white pt-4 small">
+          <a href="tel:073088 2100" class="text-white">P: 07 3088 2100<br>
+          <a href="mailto:goldcoast@conquertermites.com.au" class="text-white">E: gc@conquertermites.com.au</a><br>
+          72 Christina Ryan Way<br>
+          Arundel, QLD, 4214<br></p>
+      </div>
+    </div>
+  </div>
+
+    <div class="container pb-5">
+      <div class="row">
+        <div class="col-lg-6">
+        <img src="../images/light-logo.svg" style="width:200px;" class="float-start mb-3"></img>
+        </div>
+        <div class="col-lg-6 text-right pb-3">
+        <p class="text-right text-green">YOUR LOCAL, TRUSTED TERMITE – PEST CONTROL COMPANY</p>
+        <a class="align-items-right text-white pt-1 pb-2" href="https://www.facebook.com/ConquerTermitesBrisbane">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-facebook" viewBox="0 0 22 22">
+          <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/>
+          </svg> Join Us on Facebook</a>
+        </div>
+    </div>
+
+    <div class="footer-btm pt-4 pb-3">
+      <div class="row justify-content-center">
+        <div class="col-lg-6 text-left">
+          <div class="copyright">
+            <p><a href="#" class="text-white small">Terms & Conditions </a>  |  <a href="#" class="text-white small"> Privacy Policy</a></p>
+          </div>
+        </div>
+        <div class="col-lg-6 text-right">
+          <div class="copyright small">
+            <p>© 2022 Conquer Termites</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+
+<!-- search index -->
+{{ if .Site.Params.search }}
+<script>
+  var indexURL = {{ "index.json" | absURL }}
+</script>
+{{ end }}
+
+{{ "<!-- Google Map API -->" | safeHTML }}
+{{ if .Site.Params.map.enable }}
+<script src="{{ .Site.Params.map.gmap_api | safeURL }}"></script>
+{{ end }}
+
+{{ "<!-- JS Plugins -->" | safeHTML }}
+{{ range .Site.Params.plugins.js}}
+<script src="{{ .link | absURL }}"></script>
+{{ end }}
+
+{{ "<!-- Main Script -->" | safeHTML }}
+{{ $script := resources.Get "js/script.js" | minify}}
+<script src="{{ $script.Permalink }}"></script>
+
+{{ "<!-- google analitycs -->" | safeHTML }}
+{{ with .Site.Params.google_analitycs_id }}
+<script>
+  (function (i, s, o, g, r, a, m) {
+    i['GoogleAnalyticsObject'] = r;
+    i[r] = i[r] || function () {
+      (i[r].q = i[r].q || []).push(arguments)
+    }, i[r].l = 1 * new Date();
+    a = s.createElement(o),
+      m = s.getElementsByTagName(o)[0];
+    a.async = 1;
+    a.src = g;
+    m.parentNode.insertBefore(a, m)
+  })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+  ga('create', '{{ . }}', 'auto');
+  ga('send', 'pageview');
+</script>
+{{ end }}
